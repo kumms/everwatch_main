@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "192760334499",
+    "project_id": "everwatch-9b405",
+    "storage_bucket": "everwatch-9b405.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192760334499:android:3a919809138d0b45b45716",
+        "android_client_info": {
+          "package_name": "com.example.sos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxitXZIGUyQKIyOUWtgYeAKDW7I_QSU-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
